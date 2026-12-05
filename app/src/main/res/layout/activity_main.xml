@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080B16">
+
+    <LinearLayout
+        android:id="@+id/home"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="#080B16">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SPLAY"
+            android:textColor="#8365FF"
+            android:textSize="76sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ENTRETENIMENTO NA TUA TV"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/enterButton"
+            android:layout_width="260dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="45dp"
+            android:text="ENTRAR"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:focusable="true" />
+
+</FrameLayout>
