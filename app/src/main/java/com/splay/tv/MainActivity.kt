@@ -91,16 +91,12 @@ class MainActivity : Activity() {
             }
         }
 
-        findViewById<Button>(R.id.enterButton).setOnClickListener {
-            home.visibility = View.GONE
-            webView.visibility = View.VISIBLE
+        // Abrir diretamente o menu principal do SPlay
+home.visibility = View.GONE
+webView.visibility = View.VISIBLE
 
-            if (webView.url == null) {
-                webView.loadUrl(website)
-            }
-
-            webView.requestFocus()
-        }
+webView.loadUrl(website)
+webView.requestFocus()
     }
 
     private fun exitFullscreen() {
@@ -120,10 +116,10 @@ class MainActivity : Activity() {
         } else if (webView.visibility == View.VISIBLE && webView.canGoBack()) {
             webView.goBack()
         } else if (webView.visibility == View.VISIBLE) {
-            webView.visibility = View.GONE
-            home.visibility = View.VISIBLE
-            findViewById<Button>(R.id.enterButton).requestFocus()
-        } else {
+
+    finish()
+
+} else {
             super.onBackPressed()
         }
     }
